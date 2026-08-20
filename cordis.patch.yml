@@ -1,0 +1,4 @@
+# dsh-file-links bundle patch: registers the file-reference chips plugin.
+- insert:
+    - id: file-links
+      name: 'dsh-file-links'
